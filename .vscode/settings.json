@@ -1,0 +1,10 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "/package.json"
+            ],
+            "url": "./node_modules/@types/package.json/package.schema.json"
+        }
+    ]
+}
